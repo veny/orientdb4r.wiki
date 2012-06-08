@@ -1,7 +1,12 @@
 [[Home]]
 
-## HTTP Proxy
+## Logger
+```ruby
+Orientdb4r.logger = Logger.new('/tmp/log.txt')
+Orientdb4r.logger.level = Logger::DEBUG
+```
 
+## HTTP Proxy
 ```ruby
 Orientdb4r.rest_proxy = 'http://proxy.example:8080'
 # or
