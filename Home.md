@@ -2,3 +2,4 @@
 
 ## Samples
 [[Samples Config]]
+[[Samples Connect]]
