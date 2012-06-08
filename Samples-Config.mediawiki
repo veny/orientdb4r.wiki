@@ -3,5 +3,7 @@
 === HTTP Proxy ===
 
 <code>
-Orientdb4r.rest_proxy = 'http://proxy.intranet:8080'
+Orientdb4r.rest_proxy = 'http://proxy.example:8080'
+# or
+Orientdb4r.rest_proxy = ENV['http_proxy']
 </code>
