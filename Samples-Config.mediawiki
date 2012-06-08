@@ -1,5 +1,5 @@
 === HTTP Proxy ===
 
-{{{
+<code>
 Orientdb4r.rest_proxy = 'http://proxy.intranet:8080'
-}}}
+</code>
