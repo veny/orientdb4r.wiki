@@ -1,6 +1,8 @@
 [[Home]]
 
 ## Logger
+* by default to ''STDOUT'' on level ''INFO''
+
 ```ruby
 Orientdb4r.logger = Logger.new('/tmp/log.txt')
 Orientdb4r.logger.level = Logger::DEBUG
