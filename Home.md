@@ -1,5 +1,5 @@
 # Orientdb4r - Ruby binding for Orient DB
 
 ## Samples
-[[Samples Config]]
-[[Samples Connect]]
+* [[Samples Config]]
+* [[Samples Connect]]
