@@ -1,1 +1,3 @@
-Welcome to the orientdb4r wiki!
+Orientdb4r - Ruby binding for Orient DB
+
+[wiki:Samples/Config]
