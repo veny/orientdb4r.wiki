@@ -6,7 +6,16 @@
 client = Orientdb4r.client
 client.connect :database => 'temp', :user => 'admin', :password => 'admin'
 
+# create a class
+client.create_class 'MyClass'
+# or with super-class and cluster
+client.create_class 'MyClass', :extends => 'OUser', :cluster => 4
 
+# or with properties
+client.create_class 'MyClass' do |c|
+  c.property 'prop1', :integer
+  c.property 'prop2', :string, :mandatory => true, :notnull => :true, :min => 1, :max => 99
+end
 ```
 
 ## Get Class
