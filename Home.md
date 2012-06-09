@@ -3,5 +3,5 @@
 ## Samples
 * [[Samples Config]]
 * [[Samples Connect]]
-* [[Sample Create Database]]
+* [[Sample Database]]
 * [[Samples Class]]
