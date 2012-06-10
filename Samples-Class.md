@@ -10,6 +10,8 @@ client.connect :database => 'temp', :user => 'admin', :password => 'admin'
 client.create_class 'MyClass'
 # or with super-class and cluster
 client.create_class 'MyClass', :extends => 'OUser', :cluster => 4
+# or force to drop an already existing class before creating
+client.create_class 'MyClass', :force => true
 
 # or with properties
 client.create_class 'MyClass' do |c|
