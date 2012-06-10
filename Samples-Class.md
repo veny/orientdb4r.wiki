@@ -43,6 +43,22 @@ clazz.clusters
 
 clazz.default_cluster
  => 4
+
+
+prop = clazz.property :password
+ => {"name"=>"password", "type"=>"STRING", "mandatory"=>true, "notNull"=>true, "min"=>nil, "max"=>nil}
+prop.name
+ => "password" 
+prop.type
+ => "STRING" 
+prop.mandatory
+ => true 
+prop.not_null
+ => true 
+prop.min
+ => nil 
+prop.max
+ => nil
 ```
 
 ## Drop Class
