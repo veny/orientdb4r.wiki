@@ -28,25 +28,20 @@ clazz = client.get_class 'OUser'
 
 clazz.name
  => "OUser"
-
 clazz.properties
  => [{"name"=>"roles", "linkedClass"=>"ORole", "type"=>"LINKSET", "mandatory"=>false, "notNull"=>false, "min"=>nil, "max"=>nil}, {"name"=>"name", "type"=>"STRING", "mandatory"=>true, "notNull"=>true, "min"=>nil, "max"=>nil}, {"name"=>"password", "type"=>"STRING", "mandatory"=>true, "notNull"=>true, "min"=>nil, "max"=>nil}]
-
 clazz.property :password
  => {"name"=>"password", "type"=>"STRING", "mandatory"=>true, "notNull"=>true, "min"=>nil, "max"=>nil}
-
 clazz.super_class
  => "" 
-
 clazz.clusters
  => [4]
-
 clazz.default_cluster
  => 4
 
-
 prop = clazz.property :password
  => {"name"=>"password", "type"=>"STRING", "mandatory"=>true, "notNull"=>true, "min"=>nil, "max"=>nil}
+
 prop.name
  => "password" 
 prop.type
