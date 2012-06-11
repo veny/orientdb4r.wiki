@@ -60,4 +60,13 @@ prop.max
 
 ```ruby
 client.drop_class 'MyClass'
+
+# or verify the the deleted class is not a super-class
+client.create_class 'MyClass', :extends => 'OUser'
+client..drop_class 'OUser'
+ => Orientdb4r::OrientdbError: 500 Internal Server Error
+	from ./projects/orientdb4r/lib/orientdb4r/rest/client.rb:129:in `rescue in command'
+	from ./projects/orientdb4r/lib/orientdb4r/rest/client.rb:122:in `command'
+        from ...
+
 ```
