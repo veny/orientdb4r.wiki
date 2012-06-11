@@ -61,12 +61,10 @@ prop.max
 ```ruby
 client.drop_class 'MyClass'
 
-# or verify the the deleted class is not a super-class
+# :mode=>:strict forbids to drop a class that is a super class for other one
 client.create_class 'MyClass', :extends => 'OUser'
-client..drop_class 'OUser'
- => Orientdb4r::OrientdbError: 500 Internal Server Error
-	from ./projects/orientdb4r/lib/orientdb4r/rest/client.rb:129:in `rescue in command'
-	from ./projects/orientdb4r/lib/orientdb4r/rest/client.rb:122:in `command'
-        from ...
-
+client.drop_class 'OUser', :mode=>:strict
+ => Orientdb4r::OrientdbError: class is super-class, cannot be deleted, name=OUser
+	from ./orientdb4r/lib/orientdb4r/client.rb:93:in `drop_class'
+	from ...
 ```
