@@ -34,7 +34,7 @@ doc['prop1'] = 2
 doc['prop2'] = 'new text'
 client.update_document doc
  => "Record #6:0 updated successfully."
-# or bas version number
+# or bad version number
 doc['@version'] = 20
 client.update_document doc
  => Orientdb4r::DataError: 409 Conflict
