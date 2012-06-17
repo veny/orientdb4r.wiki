@@ -1,6 +1,6 @@
 [[Home]]
 
-* see '[[Samples Class]] / Create Class' for definition of the class used here
+* see [[Samples Class]] / 'Create Class' for definition of the class used here
 
 ## Create
 
