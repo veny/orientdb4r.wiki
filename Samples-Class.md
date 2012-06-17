@@ -15,8 +15,8 @@ client.create_class 'MyClass', :force => true
 
 # or with properties
 client.create_class 'MyClass' do |c|
-  c.property 'prop1', :integer
-  c.property 'prop2', :string, :mandatory => true, :notnull => :true, :min => 1, :max => 99
+  c.property 'prop1', :integer, :notnull => :true, :min => 1, :max => 99
+  c.property 'prop2', :string, :mandatory => true
 end
 ```
 
