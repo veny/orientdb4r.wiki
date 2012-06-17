@@ -6,4 +6,25 @@
 
 ```ruby
 rid = client.create_document({ '@class' => CLASS, 'prop1' => 1, 'prop2' => 'text' })
+  => "#6:0"
+# or error if no mandatory property presented
+client.create_document({ '@class' => 'MyClass', 'prop1' => 1 })
+ => Orientdb4r::DataError: 500 Internal Server Error
+	from /home/veny/projects/orientdb4r/lib/orientdb4r/rest/client.rb:155:in `rescue in create_document'
+	from ...
+```
+
+## Read
+
+```ruby
+```
+
+## Update
+
+```ruby
+```
+
+## Delete
+
+```ruby
 ```
