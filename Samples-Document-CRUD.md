@@ -17,11 +17,14 @@ client.create_document({ '@class' => 'MyClass', 'prop1' => 1 })
 ## Read
 
 ```ruby
+client.get_document rid
+ => {"@type"=>"d", "@rid"=>"#6:0", "@version"=>0, "@class"=>"MyClass", "prop1"=>1, "prop2"=>"text"}
 ```
 
 ## Update
 
 ```ruby
+
 ```
 
 ## Delete
