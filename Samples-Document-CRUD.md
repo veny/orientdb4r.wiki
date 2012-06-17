@@ -45,4 +45,10 @@ client.update_document doc
 ## Delete
 
 ```ruby
+client.delete_document rid
+# and again -> document already does not exist 
+client.delete_document rid
+ => Orientdb4r::DataError: 404 Resource Not Found: com.orientechnologies.orient.core.exception.ORecordNotFoundException: The record with id #6:0 was not found
+	from /home/veny/projects/orientdb4r/lib/orientdb4r/rest/client.rb:205:in `rescue in delete_document'
+	from ...
 ```
