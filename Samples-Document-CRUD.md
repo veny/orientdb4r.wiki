@@ -29,7 +29,17 @@ client.get_document '#6:1'
 ## Update
 
 ```ruby
-
+doc = client.get_document rid
+doc['prop1'] = 2
+doc['prop2'] = 'new text'
+client.update_document doc
+ => "Record #6:0 updated successfully."
+# or bas version number
+doc['@version'] = 20
+client.update_document doc
+ => Orientdb4r::DataError: 409 Conflict
+	from /home/veny/projects/orientdb4r/lib/orientdb4r/rest/client.rb:190:in `rescue in update_document'
+	from ...
 ```
 
 ## Delete
