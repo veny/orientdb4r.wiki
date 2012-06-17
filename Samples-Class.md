@@ -54,6 +54,13 @@ prop.min
  => nil 
 prop.max
  => nil
+
+
+# or try to get an unknown class
+client.get_class 'UnknownClass'
+ => Orientdb4r::NotFoundError: class not found, name=UnknownClass
+	from /home/veny/projects/orientdb4r/lib/orientdb4r/rest/client.rb:92:in `get_class'
+	from ...
 ```
 
 ## Drop Class
