@@ -32,6 +32,10 @@ Expected goals of the study are
 **Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
  * source - a user which performed the activity
  * object - link to a target object the activity was in interaction with
+  * login -> object = NULL
+  * reading article -> article
+  * renaming community -> community
+  * likeIt of galery -> gallery
 
 Content Types - group of entities representing a content produced by users
  * author - author of the content
