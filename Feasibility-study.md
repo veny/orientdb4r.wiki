@@ -29,11 +29,11 @@ Expected goals of the study are
 
 **Contact** - a typed association between users (e.g. friend, family, co-worker, enemy, ...)
 
-**Activity** - an action
+**Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
  * source - a user which performed the activity
- * object - 
+ * object - link to a target object the activity was in interaction with
 
-Content Types - group of entities representig a content produced by users
+Content Types - group of entities representing a content produced by users
  * author - author of the content
  * accessible_in - users of those communities can see the content
 
