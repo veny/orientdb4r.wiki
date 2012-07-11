@@ -11,5 +11,10 @@ Expected goals of the study are
 * set of typical SQL queries solving data mining with social character
 * performance observations and recommendations
 
-[![Image](https://github.com/veny/orientdb4r/blob/master/fstudy/domain_model.png?raw=true)]
 
+# Domain Model
+[![Image](https://github.com/veny/orientdb4r/blob/master/fstudy/domain_model.png?raw=true)]
+## Legenda
+User - a user in system
+OrgUnit - an organisational unit intended to represent hierarchical structure of an organisation
+Community - 
