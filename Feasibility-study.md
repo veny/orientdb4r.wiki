@@ -11,6 +11,5 @@ Expected goals of the study are
 * set of typical SQL queries solving data mining with social character
 * performance observations and recommendations
 
-
-
+[![Image](orientdb4r/fstudy/domain_model.png)]
 
