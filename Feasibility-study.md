@@ -22,4 +22,15 @@ Expected goals of the study are
 **OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
 * descendants - set of subordinated units
 
-**Community** - 
+**Community** - a social group of interacting people that shares common values/hobbies
+
+**Contact** - a typed association between users (e.g. friend, family, co-worker, enemy, ...)
+
+Content Types - group of entities representig a content produced by users
+
+**Article** - an article
+
+**Gallery** - a photo gallery
+
+**Term** - a term/event 
+
