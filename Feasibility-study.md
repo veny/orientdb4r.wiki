@@ -18,6 +18,8 @@ Expected goals of the study are
 ## Legenda
 
 **User** - a user in system
+ * unit - a user belongs into one unit
+ * communities - a user is member of given communities
 
 **OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
 * descendants - set of subordinated units
