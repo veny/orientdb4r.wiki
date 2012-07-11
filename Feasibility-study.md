@@ -20,6 +20,7 @@ Expected goals of the study are
 **User** - a user in system
  * unit - a user belongs into one unit
  * communities - a user is member of given communities
+ * contacts - an ad-hoc connection to other users
 
 **OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
 * descendants - set of subordinated units
@@ -28,11 +29,16 @@ Expected goals of the study are
 
 **Contact** - a typed association between users (e.g. friend, family, co-worker, enemy, ...)
 
+**Activity** - 
+ * author - author of the content
+ * accessible_in - users of those communities can see the content
+ * 
+
 Content Types - group of entities representig a content produced by users
 
 **Article** - an article
 
 **Gallery** - a photo gallery
 
-**Term** - a term/event 
+**Term** - a term/event in calendar
 
