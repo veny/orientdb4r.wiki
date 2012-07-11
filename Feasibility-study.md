@@ -28,10 +28,13 @@ Expected goals of the study are
 
 **Community** - a social group of interacting people that shares common values/hobbies
 
-**Contact** - a typed association between users (e.g. friend, family, co-worker, enemy, ...)
+**Contact** - a typed association between users
+ * type - friend, family, co-worker, enemy, ...
 
 **Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
  * source - a user which performed the activity
+ * communities - a set of communities where the source (user) was member in the time of activity. this is required because of community statistics where an action has to be included even in case that the user is no more member of the community.
+  * i know this is an realy artificial businnes case, but don't forgett it's feasibility study...
  * object - link to a target object the activity was in interaction with
   * login -> NULL
   * reading article -> article
@@ -48,4 +51,3 @@ Content Types - group of entities representing a content produced by users
 **Gallery** - a photo gallery
 
 **Term** - a term/event in calendar
-
