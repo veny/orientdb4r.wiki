@@ -21,6 +21,7 @@ Expected goals of the study are
  * unit - a user belongs into one unit
  * communities - a user is member of given communities
  * contacts - an ad-hoc connection to other users
+ * roles - a list of roles/rights in system (USER, UNIT_ADMIN, COMMUNITY_ADMIN, CONTENT_CENSOR, ...)
 
 **OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
 * descendants - set of subordinated units
@@ -32,14 +33,15 @@ Expected goals of the study are
 **Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
  * source - a user which performed the activity
  * object - link to a target object the activity was in interaction with
-  * login -> object = NULL
+  * login -> NULL
   * reading article -> article
   * renaming community -> community
-  * likeIt of galery -> gallery
+  * likeIt on galery -> gallery
 
 Content Types - group of entities representing a content produced by users
  * author - author of the content
  * accessible_in - users of those communities can see the content
+  * e.g. ADMIN or CONTENT_CENSOR can in an management use case release the content for a given community
 
 **Article** - an article
 
