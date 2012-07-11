@@ -1,11 +1,12 @@
 [[Home]]
 
-This feasibility study represents analysis and evaluation of OrientDB graph-document database engine based on
+The goal of a feasibility study is to outline and clarify the aspects connected to the technical realisation of a persistent storage for a virtual application with social network character. The persistent storage elaboration is based on:
 
+* OrientDB graph-document database engine
 * an "almost" real application domain model
 * a set of use cases typical for a Web2.0 application with social aspects
 
-Expected goals of the study are
+Expected targets of the study are
 
 * design strategies for domain model conversion into OrientDB classes
 * set of typical SQL queries solving data mining with social character
