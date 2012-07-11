@@ -6,3 +6,5 @@
 * [[Sample Database]]
 * [[Samples Class]]
 * [[Samples Document CRUD]]
+
+* [[Feasibility Study]]
