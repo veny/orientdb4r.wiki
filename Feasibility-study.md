@@ -14,11 +14,12 @@ Expected goals of the study are
 
 # Domain Model
 ![Domain Model](https://github.com/veny/orientdb4r/blob/master/fstudy/domain_model.png?raw=true)
-[![Image]()]
+
 ## Legenda
 
-User - a user in system
+**User** - a user in system
 
-OrgUnit - an organisational unit intended to represent hierarchical structure of an organisation
+**OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
+* descendants - set of subordinated units
 
-Community - 
+**Community** - 
