@@ -5,5 +5,12 @@ This feasibility study represents analysis and evaluation of OrientDB graph-docu
 * an "almost" real application domain model
 * a set of use cases typical for a Web2.0 application with social aspects
 
+Expected goals of the study are
+
+* design strategies for domain model conversion into OrientDB classes
+* set of typical SQL queries solving data mining with social character
+* performance observations and recommendations
+
+
 
 
