@@ -12,5 +12,5 @@ Expected goals of the study are
 * performance observations and recommendations
 
 [![Image](orientdb4r/fstudy/domain_model.png)]
+[![Image](https://github.com/veny/orientdb4r/blob/master/fstudy/domain_model.png)]
 [[orientdb4r/fstudy/domain_model.png]]
-
