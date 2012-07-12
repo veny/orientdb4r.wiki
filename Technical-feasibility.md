@@ -1,0 +1,63 @@
+[[Home]]
+
+The goal of a feasibility study is to outline and clarify the aspects connected to the technical realisation of a persistent storage for a virtual application with social network character. The persistent storage elaboration is based on:
+
+* OrientDB graph-document database engine
+* document model
+* an "almost" real application domain model
+* a set of use cases typical for a Web2.0 application with social aspects
+
+Expected targets of the study are
+
+* design strategies for domain model conversion into OrientDB classes
+* set of typical SQL queries solving data mining with social character
+* performance observations and recommendations
+
+
+# Domain Model
+![Domain Model](https://github.com/veny/orientdb4r/blob/master/fstudy/domain_model.png?raw=true)
+
+## Legenda
+
+**User** - a user in system
+ * unit - a user belongs into one organisational unit
+ * communities - a user is member of given communities
+ * contacts - an ad-hoc connection to other users
+ * roles - a list of roles/rights in system (USER, UNIT_ADMIN, COMMUNITY_ADMIN, CONTENT_CENSOR, ...)
+
+**OrgUnit** - an organisational unit intended to represent hierarchical/tree structure of an organisation
+* descendants - set of subordinated units
+
+**Community** - a social group of interacting people that shares common values/hobbies
+
+**Contact** - a typed association between users
+ * type - friend, family, co-worker, enemy, ...
+
+**Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
+ * source - a user which performed the activity
+ * communities - a set of communities where the source (user) was member in the time of activity. this is required because of 
+  * community statistics have to include all action of a time frame even in case that the user is no more member of the community
+  * we expect big fluctuation of members in communities
+  * i know this is realy artificial businnes case, but don't forget it's feasibility study...
+ * object - link to a target object the activity was in interaction with
+  * login -> NULL
+  * reading article -> article
+  * renaming community -> community
+  * likeIt on galery -> gallery
+
+Content Types - group of entities representing a content produced by users
+ * author - author of the content
+ * accessible_in - users of those communities can see the content
+  * e.g. ADMIN or CONTENT_CENSOR can in an management use case release the content for a given community
+
+**Article** - an article
+
+**Gallery** - a photo gallery
+
+**Term** - a term/event in calendar
+
+## Sample Object Model
+![Sample1](https://github.com/veny/orientdb4r/blob/master/fstudy/sample1_object_diagram.png?raw=true)
+
+# Design
+* [[Technical Feasibility Design v1]]
