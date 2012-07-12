@@ -56,4 +56,4 @@ Content Types - group of entities representing a content produced by users
 **Term** - a term/event in calendar
 
 ## Sample Object Model
-[Sample1](https://github.com/veny/orientdb4r/blob/master/fstudy/sample1_object_diagram.png?raw=true)
+![Sample1](https://github.com/veny/orientdb4r/blob/master/fstudy/sample1_object_diagram.png?raw=true)
