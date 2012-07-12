@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Teachnical Feasibility]]
+[[Technical Feasibility]]
 
 ## Questions
 
