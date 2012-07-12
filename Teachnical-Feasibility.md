@@ -57,3 +57,6 @@ Content Types - group of entities representing a content produced by users
 
 ## Sample Object Model
 ![Sample1](https://github.com/veny/orientdb4r/blob/master/fstudy/sample1_object_diagram.png?raw=true)
+
+# Design
+* [[Technical Feasibility Design v1]]
