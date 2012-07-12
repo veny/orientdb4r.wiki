@@ -7,4 +7,4 @@
 * [[Samples Class]]
 * [[Samples Document CRUD]]
 
-* [[Teachnical Feasibility]]
+* [[Technical Feasibility]]
