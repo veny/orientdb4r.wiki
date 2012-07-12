@@ -34,8 +34,10 @@ Expected targets of the study are
 
 **Activity** - an action performed in system by a user (login, logout, reading article, renaming community, ...)
  * source - a user which performed the activity
- * communities - a set of communities where the source (user) was member in the time of activity. this is required because of community statistics where an action has to be included even in case that the user is no more member of the community.
-  * i know this is an realy artificial businnes case, but don't forgett it's feasibility study...
+ * communities - a set of communities where the source (user) was member in the time of activity. this is required because of 
+  * community statistics have to include all action of a time frame even in case that the user is no more member of the community
+  * we expect big fluctuation of members in communities
+  * i know this is realy artificial businnes case, but don't forget it's feasibility study...
  * object - link to a target object the activity was in interaction with
   * login -> NULL
   * reading article -> article
