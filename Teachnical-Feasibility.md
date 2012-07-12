@@ -20,7 +20,7 @@ Expected targets of the study are
 ## Legenda
 
 **User** - a user in system
- * unit - a user belongs into one unit
+ * unit - a user belongs into one organisational unit
  * communities - a user is member of given communities
  * contacts - an ad-hoc connection to other users
  * roles - a list of roles/rights in system (USER, UNIT_ADMIN, COMMUNITY_ADMIN, CONTENT_CENSOR, ...)
