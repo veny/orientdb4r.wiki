@@ -87,9 +87,9 @@ Content Types - group of entities representing a content produced by users
 
 ### Queries
 * count of activities of type 0 (_login_)
- * select count(*) from activity where type = 0
+ * **select count(*) from activity where type = 0**
  * 1 item(s) found. Query executed in 12.571 sec(s).
 
 * count of activities of type 2 (_likeit_) in given week in given community
- * select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0
+ * **select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0**
  * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException
