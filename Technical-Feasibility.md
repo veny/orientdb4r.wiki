@@ -85,4 +85,5 @@ Content Types - group of entities representing a content produced by users
 * ContentTypes: 10 000 (0..3 communities, symmetric distribution of classes)
 * Activities: 1 000 000 (0..3 communities, symmetric distribution of types)
 
-## Queries
+### Queries
+* count of activities "_login_"
