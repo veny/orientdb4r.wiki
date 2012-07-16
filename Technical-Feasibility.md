@@ -59,5 +59,19 @@ Content Types - group of entities representing a content produced by users
 ## Sample Object Model
 ![Sample1](https://github.com/veny/orientdb4r/blob/master/fstudy/sample1_object_diagram.png?raw=true)
 
-# Design
+# Version 1
+## Design
 * [[Technical Feasibility Design v1]]
+
+## Performance
+* Computer: Intel(R) Core(TM) i7-2640M CPU @ 2.80GHz, SSD disc, 8GB RAM
+* OS: Linux 3.4.4-2-ARCH #1 SMP PREEMPT Sun Jun 24 18:59:47 CEST 2012 x86_64 GNU/Linux
+* JRE: Oracle Java(TM) SE Runtime Environment (build 1.6.0_33-b03)
+* OrientDB: 1.0.1 standard installation without changes in configuration
+* a new created database of type 'local' (files stored on SSD)
+* used REST API
+
+### Data
+
+
+## Queries
