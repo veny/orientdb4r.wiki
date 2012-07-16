@@ -74,9 +74,9 @@ Content Types - group of entities representing a content produced by users
 ### Data
 * Communities: 10
 * OrgUnits: 12
-* Users: 10 000
-* Contacts: 39 734
-* ContentTypes: 10 000
-* Activities: 1 000 000
+* Users: 10 000 (0..3 communities)
+* Contacts: 39 734 (0..7 pro user, average 4 pro user)
+* ContentTypes: 10 000 (0..3 communities)
+* Activities: 1 000 000 (0..3 communities)
 
 ## Queries
