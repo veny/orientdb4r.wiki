@@ -109,4 +109,4 @@ Content Types - group of entities representing a content produced by users
  * ?? is there a way how to join the queries into one?
 
 * mostly visited/readed articles (Activity.type = 4) in a given community (#7:0)
-* ?? how to construct such query without 'GROUP BY'?
+ * ?? how to construct such query without 'GROUP BY'?
