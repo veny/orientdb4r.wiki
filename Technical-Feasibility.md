@@ -74,7 +74,8 @@ Content Types - group of entities representing a content produced by users
 * single server orientdb-distributed-1.1.0-SNAPSHOT [Svn 6136]
 * default configuration after install
 * database of type 'local' (files stored on SSD)
-* used REST API (no Keep-Alive connections) with Orientdb4r driver
+* used REST API (no Keep-Alive connections) with Orientdb4r driver for data import
+* used _sonsole_ for querying
 
 ### Data
 * Communities: 10
