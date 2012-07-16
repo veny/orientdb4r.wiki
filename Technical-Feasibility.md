@@ -71,7 +71,7 @@ Content Types - group of entities representing a content produced by users
 * JRE: Oracle Java(TM) SE Runtime Environment (build 1.6.0_33-b03)
 
 ### OrientDB
-* single server orientdb-distributed-1.1.0-SNAPSHOT [Svn 6136]
+* single server orientdb-1.1.0-SNAPSHOT [Svn 6136]
 * default configuration after install
 * database of type 'local' (files stored on SSD)
 * used REST API (no Keep-Alive connections) with Orientdb4r driver for data import
@@ -89,7 +89,7 @@ Content Types - group of entities representing a content produced by users
 * count of activities of type 0 (_login_)
 
     orientdb> select count(*) from activity where type = 0
-    Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 0]
-    Error: java.lang.IllegalMonitorStateException
+    1 item(s) found. Query executed in 12.571 sec(s).
 
+* count of activities of type 2 (_likeit_) in given week in given community
 
