@@ -94,8 +94,7 @@ Content Types - group of entities representing a content produced by users
  * **select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0**
  * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException
 
-* friends (type 0) of given user
- * **traverse b from contact where a = #8:0 and type = 0**
- * 1 item(s) found. Traverse executed in 0.366 sec(s).
- * ?? the result contains only entry from class Contact. how can I obtain directly item from class User?
-
+* friends (type 0) of given user (#8:0)
+ * **select from (traverse b from (select from Contact where a = #8:0)) where @class = 'User'**
+ * 2 item(s) found. Query executed in 0.283 sec(s).
+ * ?? is there a simpler way to construct the query
