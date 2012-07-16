@@ -90,7 +90,7 @@ Content Types - group of entities representing a content produced by users
  * **select count(*) from activity where type = 0**
  * 1 item(s) found. Query executed in 12.571 sec(s).
 
-* count of activities of type 2 (_likeit_) in given week in given community
+* count of activities of type 2 (_likeit_) in last week in given community (#7:0)
  * **select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0**
  * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException
 
@@ -98,3 +98,12 @@ Content Types - group of entities representing a content produced by users
  * **select from (traverse b from (select from Contact where a = #8:0)) where @class = 'User'**
  * 2 item(s) found. Query executed in 0.283 sec(s).
  * ?? is there a simpler way to construct the query
+
+* gets all people working in org. units superior to org. unit of given user (#8:1)
+ * **select unit from user where @rid = #8:1**
+ * 1 item(s) found. Query executed in 0.0030 sec(s). ==> unit's rid: #6:8
+ * **select from user where any() traverse(0,1) (descendants contains #6:8)**
+ * 809 item(s) found. Query executed in 0.458 sec(s).
+ * ?? is there a way how to join the queries into one?
+
+ 
