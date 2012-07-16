@@ -108,4 +108,5 @@ Content Types - group of entities representing a content produced by users
  * 809 item(s) found. Query executed in 0.458 sec(s).
  * ?? is there a way how to join the queries into one?
 
-* articles marked with 'likeit' (Activity.type = 2) by my co-worker (Contact.type = 2)
+* mostly visited/readed articles (Activity.type = 4) in a given community (#7:0)
+* ?? how to construct such query without 'GROUP BY'?
