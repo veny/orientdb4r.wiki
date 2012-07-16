@@ -91,5 +91,5 @@ Content Types - group of entities representing a content produced by users
     orientdb> select count(*) from activity where type = 0
     Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 0]
     Error: java.lang.IllegalMonitorStateException
-    orientdb> 16.7.2012 14:46:06 com.orientechnologies.common.log.OLogManager log
-    SEVERE: Received unread response from localhost/127.0.0.1:2424 probably corrupted data from the network connection. Cleared dirty data in the buffer (31 bcount:166634l]ÿÿÿÿÿÿ
+
+
