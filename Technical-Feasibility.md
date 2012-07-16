@@ -75,7 +75,7 @@ Content Types - group of entities representing a content produced by users
 * default configuration after install
 * database of type 'local' (files stored on SSD)
 * used REST API (no Keep-Alive connections) with Orientdb4r driver for data import
-* used _sonsole_ for querying
+* used _console_ for querying
 
 ### Data
 * Communities: 10
