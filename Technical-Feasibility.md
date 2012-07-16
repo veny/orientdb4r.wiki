@@ -69,9 +69,14 @@ Content Types - group of entities representing a content produced by users
 * JRE: Oracle Java(TM) SE Runtime Environment (build 1.6.0_33-b03)
 * OrientDB: 1.0.1 standard installation without changes in configuration
 * a new created database of type 'local' (files stored on SSD)
-* used REST API
+* used REST API (no Keep-Alive connections)
 
 ### Data
-
+* Communities: 10
+* OrgUnits: 12
+* Users: 10 000
+* Contacts: 39 734
+* ContentTypes: 10 000
+* Activities: 1 000 000
 
 ## Queries
