@@ -89,13 +89,15 @@ Content Types - group of entities representing a content produced by users
 * count of activities of type 0 (_login_)
  * **select count(*) from activity where type = 0**
  * 1 item(s) found. Query executed in 12.571 sec(s).
+ * what about performance? some index?
 
 * count of activities of type 2 (_likeit_) in last week in given community (#7:0)
  * **select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0**
  * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException
+ * ?? why?
 
-* friends (type 0) of given user (#8:0)
- * **select from (traverse b from (select from Contact where a = #8:0)) where @class = 'User'**
+* friends (Contact.type = 0) of given user (#8:0)
+ * **select from (traverse b from (select from Contact where a = #8:0 and type = 0)) where @class = 'User'**
  * 2 item(s) found. Query executed in 0.283 sec(s).
  * ?? is there a simpler way to construct the query
 
@@ -106,4 +108,4 @@ Content Types - group of entities representing a content produced by users
  * 809 item(s) found. Query executed in 0.458 sec(s).
  * ?? is there a way how to join the queries into one?
 
- 
+* articles marked with 'likeit' (Activity.type = 2) by my co-worker (Contact.type = 2)
