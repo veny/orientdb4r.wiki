@@ -94,3 +94,6 @@ Content Types - group of entities representing a content produced by users
   Error: java.lang.IllegalMonitorStateException
   orientdb> 16.7.2012 14:46:06 com.orientechnologies.common.log.OLogManager log
   SEVERE: Received unread response from localhost/127.0.0.1:2424 probably corrupted data from the network connection. Cleared dirty data in the buffer (31 bcount:166634l]ÿÿÿÿÿÿ
+
+> as
+> as
