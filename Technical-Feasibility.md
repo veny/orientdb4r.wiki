@@ -87,21 +87,21 @@ Content Types - group of entities representing a content produced by users
 
 ### Queries
 * count of activities of type 0 (_login_)
- * **select count(*) from activity where type = 0**
+ * `select count(*) from activity where type = 0`
  * 1 item(s) found. Query executed in 12.571 sec(s).
- * => **create index activity.type notunique**
+ * => `create index activity.type notunique`
  * => improvement to 2.5 sec(s).
  * ?? other performance tips?
 
 * count of activities of type 2 (_likeit_) in last week in given community (#7:0)
- * **select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0**
- * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException
+ * `select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0
+ Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException`
  * ?? why?
- * => **create index compositeIndex on activity (type, stamp) notunique
+ * => `create index compositeIndex on activity (type, stamp) notunique`
  * => improvement to 4.6 sec(s).
 
 * friends (Contact.type = 0) of given user (#8:0)
- * **select from (traverse b from (select from Contact where a = #8:0 and type = 0)) where @class = 'User'**
+ * `select from (traverse b from (select from Contact where a = #8:0 and type = 0)) where @class = 'User'`
  * 2 item(s) found. Query executed in 0.283 sec(s).
  * ?? is there a simpler way to construct the query
 
@@ -109,10 +109,10 @@ Content Types - group of entities representing a content produced by users
  * `select from user where unit in (select from orgunit where descendants in (traverse unit from #8:1))`
  * 809 item(s) found. Query executed in 0.225 sec(s).
  * DEPRECATED:
- * **select unit from user where @rid = #8:1**
-  * 1 item(s) found. Query executed in 0.0030 sec(s). ==> unit's rid: #6:8
-  * **select from user where unit traverse(0,1) (descendants contains #6:8)**
-  * 809 item(s) found. Query executed in 0.458 sec(s).
+   * `select unit from user where @rid = #8:1`
+   * 1 item(s) found. Query executed in 0.0030 sec(s). ==> unit's rid: #6:8
+   * `select from user where unit traverse(0,1) (descendants contains #6:8)`
+   * 809 item(s) found. Query executed in 0.458 sec(s).
 
 * mostly visited/readed articles (Activity.type = 4) in a given community (#7:0)
  * ?? how to construct such query without 'GROUP BY'?
