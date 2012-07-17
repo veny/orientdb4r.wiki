@@ -108,7 +108,7 @@ Content Types - group of entities representing a content produced by users
 * gets all people working in org. units superior to org. unit of given user (#8:1)
  * **select unit from user where @rid = #8:1**
  * 1 item(s) found. Query executed in 0.0030 sec(s). ==> unit's rid: #6:8
- * **select from user where any() traverse(0,1) (descendants contains #6:8)**
+ * **select from user where unit traverse(0,1) (descendants contains #6:8)**
  * 809 item(s) found. Query executed in 0.458 sec(s).
  * ?? is there a way how to join the queries into one?
 
