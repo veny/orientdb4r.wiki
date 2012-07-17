@@ -94,8 +94,8 @@ Content Types - group of entities representing a content produced by users
  * ?? other performance tips?
 
 * count of activities of type 2 (_likeit_) in last week in given community (#7:0)
- * `select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0
- Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException`
+ * `select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0`
+ * Error: com.orientechnologies.orient.core.exception.OStorageException: Error on executing command: OSQLQuery [text=select count(*) from activity where type = 2 and stamp > 1341840500 and stamp < 1342445448 and communities contains #7:0] Error: java.lang.IllegalMonitorStateException`
  * ?? why?
  * => `create index compositeIndex on activity (type, stamp) notunique`
  * => improvement to 4.6 sec(s).
