@@ -23,4 +23,5 @@ client.disconnect
 ```ruby
 # additional authentication to the server with a user that has rights to 'server.info' resource
 client.server :user => 'root', :password => 'root'
+ => {"connections"=>[{"connectionId"=>"9", "remoteAddress"=>"/127.0.0.1:49546", "db"=>"-", "user"=>"-", ...
 ```
