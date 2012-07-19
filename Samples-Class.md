@@ -17,7 +17,15 @@ client.create_class 'MyClass', :force => true
 client.create_class 'MyClass' do |c|
   c.property 'prop1', :integer, :notnull => true, :min => 1, :max => 99
   c.property 'prop2', :string, :mandatory => true
+  c.link     'user',  :linkset, 'OUser'
 end
+
+# or in one step
+client.create_class('MyClass', :properties => [
+          { :property => 'prop1', :type => :integer },
+          { :property => 'prop2', :type => :string, :mandatory => true, :notnull => true, :min => 1, :max => 99 },
+          { :property => 'user',  :type => :linkset, :linked_class => 'OUser' }
+      ])
 ```
 
 ## Get Class
