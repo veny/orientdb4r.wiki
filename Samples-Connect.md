@@ -16,3 +16,11 @@ client.connect :database => 'temp', :user => 'admin', :password => 'admin'
 ```ruby
 client.disconnect
 ```
+
+
+## Server Info
+
+```ruby
+# additional authentication to the server with a user that has rights to 'server.info' resource
+client.server :user => 'root', :password => 'root'
+```
