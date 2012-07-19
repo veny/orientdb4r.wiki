@@ -22,10 +22,10 @@ end
 
 # or in one step
 client.create_class('MyClass', :properties => [
-          { :property => 'prop1', :type => :integer },
-          { :property => 'prop2', :type => :string, :mandatory => true, :notnull => true, :min => 1, :max => 99 },
-          { :property => 'user',  :type => :linkset, :linked_class => 'OUser' }
-      ])
+  { :property => 'prop1', :type => :integer },
+  { :property => 'prop2', :type => :string, :mandatory => true, :notnull => true, :min => 1, :max => 99 },
+  { :property => 'user',  :type => :linkset, :linked_class => 'OUser' }
+])
 ```
 
 ## Get Class
