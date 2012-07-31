@@ -11,6 +11,18 @@ client = Orientdb4r.client :host => 'any.host.com', :port => 2480, :ssl => false
 client.connect :database => 'temp', :user => 'admin', :password => 'admin'
 ```
 
+## Connect to Distributed Cluster
+
+```ruby
+client = Orientdb4r.client :nodes => [{:host => '1.domain.com'}, {:host => '2.domain.com', :port => 2481}]
+# or with RoundRobin load balancing
+client = Orientdb4r.client :nodes => [{}, {:port => 2481}], :load_balancing => :round_robin
+````
+
+### Load Balancing
+ * default mode is ':sequence' which calls cluster nodes in the order of nodes defined by the client initialization (next node will be used if the current one fails)
+ * ':round_robin' assigns work in round-robin order per nodes defined by the client initialization.
+
 ## Disconnect
 
 ```ruby
