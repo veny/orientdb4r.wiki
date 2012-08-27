@@ -9,16 +9,15 @@ Orientdb4r.logger.level = Logger::DEBUG
 ```
 
 ## Connection Library
- * default: RestClient
+ * default: [RestClient](http://rubygems.org/gems/rest-client)
 ```ruby
 # Excon HTTP library with Keep-Alive connection
 client = Orientdb4r.client :connection_library => :excon
 ```
 
-
 ## HTTP Proxy
 ```ruby
-Orientdb4r.rest_proxy = 'http://proxy.example:8080'
+client = Orientdb4r.client :proxy => 'http://proxy.example:8080'
 # or
-Orientdb4r.rest_proxy = ENV['http_proxy']
+client = Orientdb4r.client :proxy => ENV['http_proxy']
 ```
