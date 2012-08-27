@@ -20,8 +20,8 @@ client = Orientdb4r.client :nodes => [{}, {:port => 2481}], :load_balancing => :
 ```
 
 ### Load Balancing
- * default mode is ':sequence' which calls cluster nodes in the order of nodes defined by the client initialization (next node will be used if the current one fails)
- * ':round_robin' assigns work in round-robin order per nodes defined by the client initialization.
+ * default mode is _:sequence_ which calls cluster nodes in the order of nodes defined by the client initialization (next node will be used if the current one fails)
+ * _:round_robin_ assigns work in round-robin order per nodes defined by the client initialization.
 
 ## Disconnect
 
