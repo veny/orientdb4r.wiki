@@ -21,3 +21,8 @@ client = Orientdb4r.client :proxy => 'http://proxy.example:8080'
 # or
 client = Orientdb4r.client :proxy => ENV['http_proxy']
 ```
+
+## User-Agent
+```ruby
+client = Orientdb4r.client :user_agent => 'Mozilla/5.0'
+```
