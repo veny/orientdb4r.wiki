@@ -6,7 +6,7 @@
 
 ```ruby
 rid = client.create_document({ '@class' => CLASS, 'prop1' => 1, 'prop2' => 'text' })
-  => "#6:0"
+ => "#6:0"
 # or error if no mandatory property presented
 client.create_document({ '@class' => 'MyClass', 'prop1' => 1 })
  => Orientdb4r::DataError: 500 Internal Server Error
