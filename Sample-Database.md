@@ -16,7 +16,7 @@ client.create_database :database => 'NewDB', :user => 'root', :password => 'root
 ## List Databases
 
 ```ruby
- client.list_databases
+client.list_databases
  => ["perf", "smevente", "temp", ...]
 ```
 
