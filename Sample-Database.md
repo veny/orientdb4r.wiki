@@ -18,6 +18,8 @@ client.create_database :database => 'NewDB', :user => 'root', :password => 'root
 ```ruby
 client.list_databases
  => ["perf", "smevente", "temp", ...]
+# additional authentication to the server with a user that has rights to 'server.listDatabases' resource
+client.list_databases :user => 'root', :password => 'root'
 ```
 
 ## Drop Database
