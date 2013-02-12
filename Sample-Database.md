@@ -31,3 +31,14 @@ client.delete_database :database => 'NewDB'
 # or define a specific user
 client.delete_database :database => 'NewDB', :user => 'root', :password => 'root'
 ```
+
+## Export
+
+```ruby
+# export connected database with file path: 
+client.export
+# or define a file path
+client.export :file => "#{Dir.tmpdir}/myFilename.gz"
+# or a non-connected DB
+client.export :database => 'temp', :user => 'admin', :password => 'admin'
+```
