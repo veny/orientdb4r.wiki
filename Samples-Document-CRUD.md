@@ -52,3 +52,13 @@ client.delete_document rid
 	from /home/veny/projects/orientdb4r/lib/orientdb4r/rest/client.rb:205:in `rescue in delete_document'
 	from ...
 ```
+
+## Batch
+
+```ruby
+client.batch({:transaction => true, :operations => [
+    {:type => :c, :record => {'@class' => 'MyClass', :prop2 => 'foo'}},
+    {:type => :d, :record => {'@rid' => '#12:13'}}
+]})
+ => {"result"=>[]}
+```
